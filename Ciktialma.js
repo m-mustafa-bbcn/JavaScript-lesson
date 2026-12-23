@@ -22,4 +22,11 @@
 // alert("iki sayının toplamı : " + (a + b));
 
 // alert("F5 tuşuna lütfen basmayınız");
-console.log(window);
+
+
+console.warn("Bu bir uyarı mesajıdır");
+debugger;
+console.error("Bu bir hata mesajıdır");
+console.info("Bu bir bilgi mesajıdır");
+console.log(location.port)
+console.log(location.port)
